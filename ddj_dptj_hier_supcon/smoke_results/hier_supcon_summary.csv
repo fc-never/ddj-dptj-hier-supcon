@@ -1,0 +1,33 @@
+﻿Method,Accuracy,DDJ_Pure_Mix_Cross,DPTJ_Pure_Mix_Cross,TotalSamples
+ClassHead,0.34375,0.1875,0.25,32
+HierCombined,0.375,0.1875,0.3125,32
+
+# config
+{
+  "dataset_root": "D:\\毕业设计\\matlab\\Dataset_DDJ_DPTJ_PureMix_Matched",
+  "out_dir": "smoke_results",
+  "epochs": 1,
+  "batch_size": 8,
+  "lr": 0.0003,
+  "image_size": 64,
+  "max_train": 32,
+  "max_test": 32,
+  "num_workers": 0,
+  "pretrained": false,
+  "amp": false,
+  "reuse_model": false,
+  "model_path": "smoke_results\\hier_supcon_best.pth",
+  "label_smoothing": 0.03,
+  "temperature": 0.2,
+  "class_weight": 1.0,
+  "jammer_weight": 0.35,
+  "presence_weight": 0.65,
+  "supcon_weight": 0.15
+}
+# best
+{
+  "epoch": 1,
+  "score": 0.375,
+  "class_acc": 0.34375,
+  "hier_acc": 0.375
+}
